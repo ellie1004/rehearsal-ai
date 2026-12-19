@@ -1,0 +1,12 @@
+# Supabase CLI 설정 (supabase link 후 project_id 가 자동으로 맞춰집니다)
+project_id = "rehearsal-ai"
+
+# 세 함수 모두 코드 안에서 로그인 사용자를 직접 확인합니다(@supabase/server 의 auth: "user").
+[functions.start-session]
+verify_jwt = false
+
+[functions.chat]
+verify_jwt = false
+
+[functions.finish-session]
+verify_jwt = false
